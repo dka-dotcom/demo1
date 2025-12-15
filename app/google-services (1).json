@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "55325799284",
+    "project_id": "shopapp-574dc",
+    "storage_bucket": "shopapp-574dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:55325799284:android:61f5e393ce4cf3041af221",
+        "android_client_info": {
+          "package_name": "com.example.shopapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBd2ze2uNjr7A-un41yZZUdZwZ9jhvFoCg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
